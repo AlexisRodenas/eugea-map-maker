@@ -1,18 +1,136 @@
 # Eugéa
 
-**Éditeur de cartes pour le jeu de rôle** : cartes de combat (donjons, grottes, labyrinthes, forêts, villages, tavernes sur plusieurs étages), plans de ville et cartes du monde, avec un **export direct vers Foundry VTT** où tout est déjà posé : murs, portes, remparts, lumières, chaque objet en tuile, toits, niveaux, escaliers et passages reliés, jour ou nuit.
+**Map editor for tabletop RPGs, with direct export to Foundry VTT · Éditeur de cartes de JDR avec export direct vers Foundry VTT**
 
-Rapide même sur de grandes cartes, entièrement dans le navigateur, sans compte ni serveur.
+**[▶ Open Eugéa in your browser / Ouvrir Eugéa dans le navigateur](https://alexisrodenas.github.io/eugea-map-maker/)**
 
-**[▶ Ouvrir Eugéa dans le navigateur](https://alexisrodenas.github.io/eugea-map-maker/)**
+![Generated village](docs/village.jpg)
 
-![Village généré](docs/village.jpg)
-
-| Donjon | Forêt | Grotte (aperçu de l'éclairage) |
+| Dungeon · Donjon | Forest · Forêt | Cave, lighting preview · Grotte, aperçu de l'éclairage |
 | --- | --- | --- |
 | ![Donjon](docs/donjon.jpg) | ![Forêt](docs/foret.jpg) | ![Grotte](docs/grotte.jpg) |
 
-## Utiliser Eugéa
+🇬🇧 [English](#english) · 🇫🇷 [Français](#français)
+
+---
+
+## English
+
+**Map editor for tabletop role-playing games**: battle maps (dungeons, caves, mazes, forests, villages, multi-floor taverns), city plans and world maps, with a **direct export to Foundry VTT** where everything is already set up: walls, doors, ramparts, lights, every object as a tile, roofs, levels, linked stairs and passages, day or night.
+
+Fast even on large maps, entirely in the browser, no account and no server. Written in **TypeScript** with the Canvas API, built with Vite into a single HTML file. The interface is in French.
+
+### Using Eugéa
+
+- **Online**: [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
+- **Offline**: download `eugea.html` from the latest [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) and open it in your browser. One file, nothing to install.
+- **From source** (Windows): double-click `Lancer.bat`, or `npm install` then `npm run dev`.
+
+Work is **saved automatically** in the browser. `Ctrl+S` downloads a `.eugea.json` file, to reopen with the Open button or by drag and drop. Custom images used on the map are included in that file.
+
+### Features
+
+**Drawing**
+- Rooms (rectangle / ellipse), brush, eraser, fill: walls are created automatically around the floor.
+- Partitions, normal / locked / **secret** doors, windows, portcullises.
+- Straight, rounded or **organic** walls (natural caves).
+- Floors: flagstone, planks, tiles, carpet, dirt, grass, rock, water, deep water, lava, chasm.
+- **Outdoor terrain** under buildings: grass, undergrowth, field, path, cobblestones, sand, mud, scree, snow, rivers… without walls or hatching.
+- More than 60 vector objects (furniture, stairs, altars, trees, firs, carts, stalls, bridges, tents, lanterns, fortified gates…), sharp at any resolution, with drop shadows.
+- **Scatter brush**: drag to sow objects at random (varied size and rotation): mixed forest, undergrowth, scree, marsh, one specific object or your own images.
+- Lights with a **live preview**: shadows cast by walls, doors and pillars, as in Foundry.
+- Labels and automatic room numbering.
+- **Floors**: as many levels as needed (basements, upper floors) on the same grid, with the level below shown in transparency to line up stairs and walls.
+
+**Ramparts** (tool `M`): crenellated stone walls or log palisades, drawn point by point, with towers at the corners. `Shift` + click on a rampart opens a gate. In Foundry, ramparts become walls and gates become real doors. The village generator can surround the village with a wall, with a gate on each road.
+
+**Passages between floors** (tool `J`): one click at the start, one at the end, on the same floor or another (trapdoor to the cellar, ladder, tunnel, portal…). Stairs, ladders and trapdoors are linked to the next floor automatically. In Foundry (v12+), a token entering the area is teleported to the other end.
+
+**Roofs**: thatch, tiles, slate, shingles, awnings, canopies. Drag a rectangle to place a roof, or click "Cover every building". Any object (tree, bridge, image…) can become a roof too. In Foundry, roofs are drawn above tokens and fade when a token walks under them. The `K` key lets you see through them to work on the inside.
+
+**Your images** (*Objects → My images* tab): connect a folder of images (PNG, WebP, SVG…, for example an asset pack), with search and subfolders, or drop images straight onto the map. An image can also **replace the drawing of a built-in object** (your trees instead of Eugéa's, your chests…), including in generated maps, with several variants picked at random. In Foundry they become tiles using the original file, with no loss of quality. If the folder is already in Foundry's data, give its path (*In Foundry*) and the export reuses the files instead of copying them.
+
+**Trees**: a trunk and a canopy. In Foundry, the canopy is drawn above tokens and fades when a token walks under it; the `K` key shows the trunks in the editor.
+
+**GM info**: secret doors, traps, numbers and "GM" texts do not appear in the players' image (`P` key to preview).
+
+**Styles**: 10 themes (Parchment, Ink & paper, Dark stone, Cavern, Blueprint, Outdoors, Sylvan ruins, Glacier, Infernal forge, Neon), every colour customisable, wall effects (hatching, shadow) that can be turned off, object shadows and vignette.
+
+**Random generators** (`Ctrl+G`), with live preview and reproducible seed:
+- **Dungeon**: scattered or compact rooms, corridors, loops, doors, round / cross-shaped / pillared rooms, water. A mood (crypt, fortress, temple, lair) decides the furniture of each room.
+- **Multi-level dungeon**: basements linked by stairs placed at the same spot.
+- **Cave**: cellular automaton, tunnels, water and lava, stalagmites, glowing crystals.
+- **Maze**: thick or thin walls, rooms, adjustable dead ends, treasure and traps.
+- **Forest**: winding path and forks, stream with a bridge, clearing with a camp, ruins, winter version, tree tops as roofs.
+- **Village / town**: streets, central square with a well or fountain, houses, tavern, smithy, shops, chapel, barns, **realistically furnished buildings** (tavern with counter, stools, fireplace, kitchen, storeroom and bedrooms upstairs; houses with common room, bedrooms and upper floor; smithy with forge and anvil…), surroundings (vegetable gardens, logs, troughs, signs, graveyard), **roofs**, fenced fields, river and bridges, lanterns, **town wall** (palisade or stone wall); paved streets and stalls in town mode.
+- **City plan** (1 square = 5 m): large fortified city in districts, town or rural market town; streets, market square, cathedral, castle, ramparts and gates, river and bridges, surrounding countryside, district names.
+- **World** (1 square = 5 km): continent, archipelago or inland; coasts, rivers, mountains and forests as pictograms, cities linked by roads, named seas and mountains, compass rose.
+
+![Generator](docs/generateur.jpg)
+
+### Export to Foundry VTT
+
+| Format | Content |
+| --- | --- |
+| **Foundry VTT** (`.foundry.json`) | One file, everything set up on import: images of each level, walls, doors, windows, ramparts, lights, **every object as a tile** (furniture, trees as trunk + canopy, roofs), floors, **linked stairs and passages**, GM notes as hidden drawings, **day or night**. Imported with the **[Eugéa Importer](https://github.com/AlexisRodenas/eugea-importer)** module. |
+| **Universal VTT** (`.dd2vtt`) | For the *Universal Battlemap Importer* module and other compatible VTTs. One file per level. |
+| **Image** (WebP / PNG / JPEG) | Printing, Roll20, Owlbear, Discord… Player or GM version, with or without roofs. |
+| **Scene JSON + images** (`.zip`) | No module needed: unzip into `Data/`, then *Import Data* on a scene. Pick the Foundry version (V14 and later, or v11 to v13). |
+
+**Floors in Foundry**: on Foundry **V14**, a multi-floor map becomes a single scene with **native levels**, and stairs are linked by "Change Level" regions. On V11 to V13, or if you choose so in the module settings, each floor becomes a scene, grouped in a folder and reachable from the navigation bar.
+
+**Transitions**: passages and stairs become teleport regions ("Teleport Token" behaviour, across scenes if needed) from Foundry v12. On v11, which has no regions, they are shown to the GM as hidden drawings.
+
+#### Installing the Eugéa Importer module
+
+The module has its own repository: **[AlexisRodenas/eugea-importer](https://github.com/AlexisRodenas/eugea-importer)**.
+
+1. In Foundry: *Add-on Modules → Install Module*.
+2. Paste this manifest URL, then *Install*:
+   ```
+   https://github.com/AlexisRodenas/eugea-importer/releases/latest/download/module.json
+   ```
+3. Enable **Eugéa Importer** in your world.
+4. **Scenes** tab → **Import an Eugéa map** → pick the `.foundry.json` file.
+
+### Shortcuts
+
+| Key | Action |
+| --- | --- |
+| `V` `R` `B` `E` `F` `N` `W` `D` `M` `O` `L` `T` `J` `H` | Select, Room, Brush, Eraser, Fill, Terrain, Wall, Door, Rampart, Objects, Light, Text, Passage, Hand |
+| Wheel / middle click / Space | Zoom / pan |
+| Right click | Erase (room, brush, terrain, door, object, light) |
+| `Q` or `Shift`+wheel | Rotate the object |
+| `Alt` | Free placement (off grid) |
+| `[` `]` | Brush size |
+| `Alt`+wheel | Scatter brush radius |
+| `Shift`+click on a rampart | Open a gate (Rampart tool) |
+| `Page ↑` / `Page ↓` | Upper / lower level |
+| `G` / `P` / `I` / `K` / `0` | Grid / player view / lighting preview / see through roofs / fit view |
+| `Ctrl+Z` `Ctrl+Y` `Ctrl+S` `Ctrl+G` `Ctrl+E` | Undo, redo, save, generate, export |
+
+### Development
+
+```
+npm install
+npm run dev      # development server
+npm run check    # TypeScript check
+npm run build    # standalone dist/index.html (a single file)
+```
+
+Code in `src/`: `model.ts` (map, levels, passages), `geometry.ts` (outlines, smoothing, hatching), `render.ts` (Canvas rendering), `lighting.ts` (visibility), `props.ts` (objects and roofs), `ramparts.ts` (ramparts), `assets.ts` (custom images), `generators/` (dungeon, cave, maze, forest, village), `export.ts` (Foundry, Universal VTT, image), `app.ts`, `tools.ts` and `tools-extra.ts` (interface).
+
+What's new in each version is in the [changelog](CHANGELOG.md) (in French). Contributions are welcome: open an [issue](https://github.com/AlexisRodenas/eugea-map-maker/issues) to report a bug or suggest an idea.
+
+---
+
+## Français
+
+**Éditeur de cartes pour le jeu de rôle** : cartes de combat (donjons, grottes, labyrinthes, forêts, villages, tavernes sur plusieurs étages), plans de ville et cartes du monde, avec un **export direct vers Foundry VTT** où tout est déjà posé : murs, portes, remparts, lumières, chaque objet en tuile, toits, niveaux, escaliers et passages reliés, jour ou nuit.
+
+Rapide même sur de grandes cartes, entièrement dans le navigateur, sans compte ni serveur. Écrit en **TypeScript** avec l'API Canvas, compilé avec Vite en un seul fichier HTML.
+
+### Utiliser Eugéa
 
 - **En ligne** : [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
 - **Hors-ligne** : téléchargez `eugea.html` dans la dernière [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) et ouvrez-le dans votre navigateur. Un seul fichier, rien à installer.
@@ -20,7 +138,7 @@ Rapide même sur de grandes cartes, entièrement dans le navigateur, sans compte
 
 Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` télécharge un fichier `.eugea.json`, à rouvrir avec le bouton Ouvrir ou par glisser-déposer. Les images personnelles utilisées sur la carte sont incluses dans ce fichier.
 
-## Fonctionnalités
+### Fonctionnalités
 
 **Dessin**
 - Salles (rectangle / ellipse), pinceau, gomme, remplissage : les murs se créent automatiquement autour du sol.
@@ -58,9 +176,7 @@ Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` tél
 - **Plan de ville** (1 case = 5 m) : grande cité fortifiée en quartiers, ville ou bourg rural ; rues, place du marché, cathédrale, château, remparts et portes, rivière et ponts, campagne alentour, noms des quartiers.
 - **Monde** (1 case = 5 km) : continent, archipel ou terres intérieures ; côtes, rivières, montagnes et forêts en pictogrammes, villes reliées par des routes, mers et montagnes nommées, rose des vents.
 
-![Générateur](docs/generateur.jpg)
-
-## Export vers Foundry VTT
+### Export vers Foundry VTT
 
 | Format | Contenu |
 | --- | --- |
@@ -73,7 +189,7 @@ Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` tél
 
 **Transitions** : les passages et les escaliers deviennent des zones de téléportation (comportement « Téléporter le jeton », d'une scène à l'autre si besoin) à partir de Foundry v12. Sur v11, qui n'a pas de zones, ils sont signalés au MJ par des dessins cachés.
 
-### Installer le module Eugéa Importer
+#### Installer le module Eugéa Importer
 
 Le module a son propre dépôt : **[AlexisRodenas/eugea-importer](https://github.com/AlexisRodenas/eugea-importer)**.
 
@@ -85,7 +201,7 @@ Le module a son propre dépôt : **[AlexisRodenas/eugea-importer](https://github
 3. Activez **Eugéa Importer** dans votre monde.
 4. Onglet **Scènes** → **Importer une carte Eugéa** → choisissez le fichier `.foundry.json`.
 
-## Raccourcis
+### Raccourcis
 
 | Touche | Action |
 | --- | --- |
@@ -101,7 +217,7 @@ Le module a son propre dépôt : **[AlexisRodenas/eugea-importer](https://github
 | `G` / `P` / `I` / `K` / `0` | Grille / vue joueurs / aperçu de l'éclairage / voir à travers les toits / recadrer |
 | `Ctrl+Z` `Ctrl+Y` `Ctrl+S` `Ctrl+G` `Ctrl+E` | Annuler, rétablir, enregistrer, générer, exporter |
 
-## Développement
+### Développement
 
 ```
 npm install
@@ -112,16 +228,8 @@ npm run build    # dist/index.html autonome (un seul fichier)
 
 Code dans `src/` : `model.ts` (carte, niveaux, passages), `geometry.ts` (contours, lissage, hachures), `render.ts` (rendu Canvas), `lighting.ts` (visibilité), `props.ts` (objets et toits), `ramparts.ts` (remparts), `assets.ts` (images personnelles), `generators/` (donjon, grotte, labyrinthe, forêt, village), `export.ts` (Foundry, Universal VTT, image), `app.ts`, `tools.ts` et `tools-extra.ts` (interface).
 
-Les nouveautés de chaque version sont dans le [journal des modifications](CHANGELOG.md).
+Les nouveautés de chaque version sont dans le [journal des modifications](CHANGELOG.md). Les contributions sont les bienvenues : ouvrez une [issue](https://github.com/AlexisRodenas/eugea-map-maker/issues) pour signaler un bug ou proposer une idée.
 
-Les contributions sont les bienvenues : ouvrez une [issue](https://github.com/AlexisRodenas/eugea-map-maker/issues) pour signaler un bug ou proposer une idée.
-
----
-
-### English
-
-Eugéa is a browser-based TTRPG map editor: battle maps (dungeons, caves, mazes, forests, villages with realistically furnished multi-floor buildings), city plans and world maps, with your own image folder (assets can also replace the built-in drawings), a scatter brush, city walls and palisades, and roofs and tree canopies that fade when tokens walk under them. Export to Foundry VTT is fully set up: walls, doors, ramparts, lights, separate object tiles, roof tiles, native Scene Levels on V14, and stairs and passages turned into teleport regions (v12+). Try it at [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/), and install the [Eugéa Importer](https://github.com/AlexisRodenas/eugea-importer) module with the manifest link above. The interface is in French.
-
-## Licence
+## License · Licence
 
 [MIT](LICENSE)
