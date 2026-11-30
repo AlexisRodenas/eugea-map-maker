@@ -22,9 +22,9 @@ Fast even on large maps, entirely in the browser, no account and no server. Writ
 
 ### Using Eugéa
 
-- **Online**: [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
-- **Offline**: download `eugea.html` from the latest [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) and open it in your browser. One file, nothing to install.
-- **From source** (Windows): double-click `Lancer.bat`, or `npm install` then `npm run dev`.
+- Online: [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
+- Offline: download `eugea.html` from the latest [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) and open it in your browser. One file, nothing to install.
+- From source (Windows): double-click `Lancer.bat`, or `npm install` then `npm run dev`.
 
 Work is **saved automatically** in the browser. `Ctrl+S` downloads a `.eugea.json` file, to reopen with the Open button or by drag and drop. Custom images used on the map are included in that file.
 
@@ -37,10 +37,10 @@ Work is **saved automatically** in the browser. `Ctrl+S` downloads a `.eugea.jso
 - Floors: flagstone, planks, tiles, carpet, dirt, grass, rock, water, deep water, lava, chasm.
 - **Outdoor terrain** under buildings: grass, undergrowth, field, path, cobblestones, sand, mud, scree, snow, rivers… without walls or hatching.
 - More than 60 vector objects (furniture, stairs, altars, trees, firs, carts, stalls, bridges, tents, lanterns, fortified gates…), sharp at any resolution, with drop shadows.
-- **Scatter brush**: drag to sow objects at random (varied size and rotation): mixed forest, undergrowth, scree, marsh, one specific object or your own images.
+- Scatter brush: drag to sow objects at random (varied size and rotation): mixed forest, undergrowth, scree, marsh, one specific object or your own images.
 - Lights with a **live preview**: shadows cast by walls, doors and pillars, as in Foundry.
 - Labels and automatic room numbering.
-- **Floors**: as many levels as needed (basements, upper floors) on the same grid, with the level below shown in transparency to line up stairs and walls.
+- Floors: as many levels as needed (basements, upper floors) on the same grid, with the level below shown in transparency to line up stairs and walls.
 
 **Ramparts** (tool `M`): crenellated stone walls or log palisades, drawn point by point, with towers at the corners. `Shift` + click on a rampart opens a gate. In Foundry, ramparts become walls and gates become real doors. The village generator can surround the village with a wall, with a gate on each road.
 
@@ -57,14 +57,14 @@ Work is **saved automatically** in the browser. `Ctrl+S` downloads a `.eugea.jso
 **Styles**: 10 themes (Parchment, Ink & paper, Dark stone, Cavern, Blueprint, Outdoors, Sylvan ruins, Glacier, Infernal forge, Neon), every colour customisable, wall effects (hatching, shadow) that can be turned off, object shadows and vignette.
 
 **Random generators** (`Ctrl+G`), with live preview and reproducible seed:
-- **Dungeon**: scattered or compact rooms, corridors, loops, doors, round / cross-shaped / pillared rooms, water. A mood (crypt, fortress, temple, lair) decides the furniture of each room.
-- **Multi-level dungeon**: basements linked by stairs placed at the same spot.
-- **Cave**: cellular automaton, tunnels, water and lava, stalagmites, glowing crystals.
-- **Maze**: thick or thin walls, rooms, adjustable dead ends, treasure and traps.
-- **Forest**: winding path and forks, stream with a bridge, clearing with a camp, ruins, winter version, tree tops as roofs.
-- **Village / town**: streets, central square with a well or fountain, houses, tavern, smithy, shops, chapel, barns, **realistically furnished buildings** (tavern with counter, stools, fireplace, kitchen, storeroom and bedrooms upstairs; houses with common room, bedrooms and upper floor; smithy with forge and anvil…), surroundings (vegetable gardens, logs, troughs, signs, graveyard), **roofs**, fenced fields, river and bridges, lanterns, **town wall** (palisade or stone wall); paved streets and stalls in town mode.
-- **City plan** (1 square = 5 m): large fortified city in districts, town or rural market town; streets, market square, cathedral, castle, ramparts and gates, river and bridges, surrounding countryside, district names.
-- **World** (1 square = 5 km): continent, archipelago or inland; coasts, rivers, mountains and forests as pictograms, cities linked by roads, named seas and mountains, compass rose.
+- Dungeon: scattered or compact rooms, corridors, loops, doors, round / cross-shaped / pillared rooms, water. A mood (crypt, fortress, temple, lair) decides the furniture of each room.
+- Multi-level dungeon: basements linked by stairs placed at the same spot.
+- Cave: cellular automaton, tunnels, water and lava, stalagmites, glowing crystals.
+- Maze: thick or thin walls, rooms, adjustable dead ends, treasure and traps.
+- Forest: winding path and forks, stream with a bridge, clearing with a camp, ruins, winter version, tree tops as roofs.
+- Village / town: streets, central square with a well or fountain, houses, tavern, smithy, shops, chapel, barns, **realistically furnished buildings** (tavern with counter, stools, fireplace, kitchen, storeroom and bedrooms upstairs; houses with common room, bedrooms and upper floor; smithy with forge and anvil…), surroundings (vegetable gardens, logs, troughs, signs, graveyard), **roofs**, fenced fields, river and bridges, lanterns, **town wall** (palisade or stone wall); paved streets and stalls in town mode.
+- City plan (1 square = 5 m): large fortified city in districts, town or rural market town; streets, market square, cathedral, castle, ramparts and gates, river and bridges, surrounding countryside, district names.
+- World (1 square = 5 km): continent, archipelago or inland; coasts, rivers, mountains and forests as pictograms, cities linked by roads, named seas and mountains, compass rose.
 
 ![Generator](docs/generateur.jpg)
 
@@ -132,9 +132,9 @@ Rapide même sur de grandes cartes, entièrement dans le navigateur, sans compte
 
 ### Utiliser Eugéa
 
-- **En ligne** : [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
-- **Hors-ligne** : téléchargez `eugea.html` dans la dernière [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) et ouvrez-le dans votre navigateur. Un seul fichier, rien à installer.
-- **Depuis les sources** (Windows) : double-cliquez sur `Lancer.bat`, ou `npm install` puis `npm run dev`.
+- En ligne : [alexisrodenas.github.io/eugea-map-maker](https://alexisrodenas.github.io/eugea-map-maker/).
+- Hors-ligne : téléchargez `eugea.html` dans la dernière [Release](https://github.com/AlexisRodenas/eugea-map-maker/releases/latest) et ouvrez-le dans votre navigateur. Un seul fichier, rien à installer.
+- Depuis les sources (Windows) : double-cliquez sur `Lancer.bat`, ou `npm install` puis `npm run dev`.
 
 Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` télécharge un fichier `.eugea.json`, à rouvrir avec le bouton Ouvrir ou par glisser-déposer. Les images personnelles utilisées sur la carte sont incluses dans ce fichier.
 
@@ -147,10 +147,10 @@ Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` tél
 - Sols : dalle, plancher, carrelage, tapis, terre, herbe, roche, eau, eau profonde, lave, gouffre.
 - **Terrain extérieur** sous les bâtiments : herbe, sous-bois, champ, chemin, pavés, sable, boue, rocaille, neige, rivières… sans murs ni hachures.
 - Plus de 60 objets vectoriels (mobilier, escaliers, autels, arbres, sapins, charrettes, étals, ponts, tentes, lanternes, portes fortifiées…), nets à toute résolution, avec ombres portées.
-- **Pinceau de dispersion** : glissez pour semer des objets au hasard (taille et orientation variées) : forêt mixte, sous-bois, rocaille, marais, un objet précis ou vos propres images.
+- Pinceau de dispersion : glissez pour semer des objets au hasard (taille et orientation variées) : forêt mixte, sous-bois, rocaille, marais, un objet précis ou vos propres images.
 - Lumières avec **aperçu dynamique** : ombres projetées par les murs, portes et colonnes, comme dans Foundry.
 - Textes et numérotation automatique des salles.
-- **Étages** : autant de niveaux que nécessaire (sous-sols, étages), sur la même grille, avec le niveau inférieur affiché en transparence pour aligner escaliers et murs.
+- Étages : autant de niveaux que nécessaire (sous-sols, étages), sur la même grille, avec le niveau inférieur affiché en transparence pour aligner escaliers et murs.
 
 **Remparts** (outil `M`) : murailles de pierre crénelées ou palissades de rondins, tracées sommet par sommet, avec tours aux angles. `Maj` + clic sur un rempart y perce une porte (porte fortifiée ou portail). Dans Foundry, les remparts deviennent des murs et les portes de vraies portes. Le générateur de village peut entourer le bourg d'une enceinte, avec une porte sur chaque route.
 
@@ -167,14 +167,14 @@ Le travail est **sauvegardé automatiquement** dans le navigateur. `Ctrl+S` tél
 **Styles** : 10 thèmes (Parchemin, Encre & papier, Pierre sombre, Caverne, Plan d'architecte, Plein air, Ruines sylvestres, Glacier, Forge infernale, Néon), toutes les couleurs personnalisables, effets autour des murs (hachures, ombre) désactivables, ombres des objets et vignette.
 
 **Générateurs aléatoires** (`Ctrl+G`), avec aperçu en direct et graine reproductible :
-- **Donjon** : salles dispersées ou compactes, couloirs, boucles, portes, salles rondes / en croix / à colonnes, eau. Une ambiance (crypte, forteresse, temple, repaire) décide du mobilier de chaque salle.
-- **Donjon sur plusieurs niveaux** : sous-sols reliés par des escaliers placés au même endroit.
-- **Grotte** : automate cellulaire, tunnels, eau et lave, stalagmites, cristaux lumineux.
-- **Labyrinthe** : murs pleins ou fins, salles, culs-de-sac réglables, trésors et pièges.
-- **Forêt** : sentier sinueux et embranchements, ruisseau avec pont, clairière avec campement, ruines, version hivernale, cimes des arbres en toits.
-- **Village / ville** : rues, place centrale avec puits ou fontaine, maisons, taverne, forge, échoppes, chapelle, granges, **bâtiments aménagés de façon réaliste** (taverne avec comptoir, tabourets, cheminée, cuisine, réserve et chambres à l'étage ; maisons avec salle commune, chambres et étage ; forge avec foyer et enclume…), abords (potagers, bûches, abreuvoirs, enseignes, cimetière), **toits**, champs clôturés, rivière et ponts, lanternes, **enceinte** (palissade ou muraille) ; rues pavées et étals en mode ville.
-- **Plan de ville** (1 case = 5 m) : grande cité fortifiée en quartiers, ville ou bourg rural ; rues, place du marché, cathédrale, château, remparts et portes, rivière et ponts, campagne alentour, noms des quartiers.
-- **Monde** (1 case = 5 km) : continent, archipel ou terres intérieures ; côtes, rivières, montagnes et forêts en pictogrammes, villes reliées par des routes, mers et montagnes nommées, rose des vents.
+- Donjon : salles dispersées ou compactes, couloirs, boucles, portes, salles rondes / en croix / à colonnes, eau. Une ambiance (crypte, forteresse, temple, repaire) décide du mobilier de chaque salle.
+- Donjon sur plusieurs niveaux : sous-sols reliés par des escaliers placés au même endroit.
+- Grotte : automate cellulaire, tunnels, eau et lave, stalagmites, cristaux lumineux.
+- Labyrinthe : murs pleins ou fins, salles, culs-de-sac réglables, trésors et pièges.
+- Forêt : sentier sinueux et embranchements, ruisseau avec pont, clairière avec campement, ruines, version hivernale, cimes des arbres en toits.
+- Village / ville : rues, place centrale avec puits ou fontaine, maisons, taverne, forge, échoppes, chapelle, granges, **bâtiments aménagés de façon réaliste** (taverne avec comptoir, tabourets, cheminée, cuisine, réserve et chambres à l'étage ; maisons avec salle commune, chambres et étage ; forge avec foyer et enclume…), abords (potagers, bûches, abreuvoirs, enseignes, cimetière), **toits**, champs clôturés, rivière et ponts, lanternes, **enceinte** (palissade ou muraille) ; rues pavées et étals en mode ville.
+- Plan de ville (1 case = 5 m) : grande cité fortifiée en quartiers, ville ou bourg rural ; rues, place du marché, cathédrale, château, remparts et portes, rivière et ponts, campagne alentour, noms des quartiers.
+- Monde (1 case = 5 km) : continent, archipel ou terres intérieures ; côtes, rivières, montagnes et forêts en pictogrammes, villes reliées par des routes, mers et montagnes nommées, rose des vents.
 
 ### Export vers Foundry VTT
 
